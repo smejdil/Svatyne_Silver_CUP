@@ -35,6 +35,32 @@ Zdrojové soubory Blenderu a STL zůstávají mimo veřejný repozitář.
 
 ![Horní pohled na budovu](Images/house-top.png)
 
+## Pohledy z FreeCADu
+
+### Izometrický pohled
+
+![Izometrický pohled na rekonstrukci ve FreeCADu](Images/freecad-isometric.png)
+
+### Čelní pohled
+
+![Čelní pohled na rekonstrukci ve FreeCADu](Images/freecad-front.png)
+
+### Zadní pohled
+
+![Zadní pohled na rekonstrukci ve FreeCADu](Images/freecad-back.png)
+
+### Levý pohled
+
+![Levý pohled na rekonstrukci ve FreeCADu](Images/freecad-left.png)
+
+### Pravý pohled
+
+![Pravý pohled na rekonstrukci ve FreeCADu](Images/freecad-right.png)
+
+### Horní pohled
+
+![Horní pohled na rekonstrukci ve FreeCADu](Images/freecad-top.png)
+
 ## Zdroj a převod jednotek
 
 Zdrojový model `Silver_005_pro_tisk_mm.stl` je binární STL se 606 820 trojúhelníky. Přes Blender MCP byla ověřena přesná shoda všech trojúhelníků se základní sítí objektu v souboru `Zkušebni_Silver_pro_tisk_005.blend` ve světových souřadnicích. Vyhodnocený objekt s aktivním vyhlazením se shoduje v 596 797 trojúhelnících. Čtyři řezy byly nezávisle přepočteny přímo z STL a souhlasí s JSON v rámci zaokrouhlení.
