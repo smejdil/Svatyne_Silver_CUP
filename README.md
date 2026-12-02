@@ -4,6 +4,11 @@ Tento pilotní projekt GeoDronaři CZ ověřuje, jak lze z fotogrammetrického m
 
 Přes Blender MCP byla ověřena zdrojová síť a z řezů a ortografických pohledů byly získány podklady pro rekonstrukci. Přes FreeCAD MCP z nich vznikl parametrický model obvodových stěn, střechy, 23 oken a dvou dveří. Pasport se soustředí na vnější obálku budovy. Rozměry vycházejí z měřítka výtisku a skutečné měřítko stavby zůstává neurčené.
 
+## Nástroje a MCP integrace
+
+- [Blender](https://www.blender.org/) a [Blender MCP na GitHubu](https://github.com/ahujasid/mcp-for-blender)
+- [FreeCAD](https://www.freecad.org/) a [FreeCAD MCP na GitHubu](https://github.com/neka-nat/freecad-mcp)
+
 ## Výstupy
 
 - [FreeCAD (.FCStd)](house-reconstructed.FCStd) – upravitelný parametrický model.
@@ -13,53 +18,17 @@ Přes Blender MCP byla ověřena zdrojová síť a z řezů a ortografických po
 
 Zdrojové soubory Blenderu a STL zůstávají mimo veřejný repozitář.
 
-## Ortografické pohledy z Blenderu
+## Ukázky modelu
 
-### Čelní pohled
+### Blender – čelní pohled
 
-![Čelní pohled na budovu](Images/house-front.png)
+![Čelní pohled na fotogrammetrický model v Blenderu](Images/house-front.png)
 
-### Zadní pohled
-
-![Zadní pohled na budovu](Images/house-back.png)
-
-### Levý pohled
-
-![Levý pohled na budovu](Images/house-left.png)
-
-### Pravý pohled
-
-![Pravý pohled na budovu](Images/house-right.png)
-
-### Horní pohled
-
-![Horní pohled na budovu](Images/house-top.png)
-
-## Pohledy z FreeCADu
-
-### Izometrický pohled
+### FreeCAD – izometrický pohled
 
 ![Izometrický pohled na rekonstrukci ve FreeCADu](Images/freecad-isometric.png)
 
-### Čelní pohled
-
-![Čelní pohled na rekonstrukci ve FreeCADu](Images/freecad-front.png)
-
-### Zadní pohled
-
-![Zadní pohled na rekonstrukci ve FreeCADu](Images/freecad-back.png)
-
-### Levý pohled
-
-![Levý pohled na rekonstrukci ve FreeCADu](Images/freecad-left.png)
-
-### Pravý pohled
-
-![Pravý pohled na rekonstrukci ve FreeCADu](Images/freecad-right.png)
-
-### Horní pohled
-
-![Horní pohled na rekonstrukci ve FreeCADu](Images/freecad-top.png)
+[Všechny pohledy s popisy](Images/README.md)
 
 ## Zdroj a převod jednotek
 
