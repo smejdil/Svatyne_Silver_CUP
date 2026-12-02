@@ -2,3 +2,4 @@
 *.blend[0-9]*
 *.blender
 *.stl
+!/3d_models/**
