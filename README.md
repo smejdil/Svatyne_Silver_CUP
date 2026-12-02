@@ -1,5 +1,7 @@
 # Svatyně Silver CUP – jednoduchý pasport budovy
 
+![Svatyně Silver CUP: od 3D skenu k modelu budovy](Images/titulni-obrazek-svatyne-silver-cup-v3.png)
+
 Tento pilotní projekt GeoDronaři CZ ověřuje, jak lze z fotogrammetrického modelu vytvořit jednoduchý pasport budovy pomocí Blenderu a FreeCADu přes MCP. Vstupem je model Pohostinství U Šulců v Záboří, cíle cyklopivního závodu Silver CUP. Fotogrammetrická síť vznikla z překrývajících se snímků stavby a posloužila také jako podklad pro 3D tištěnou miniaturu. [Popis vzniku modelu na GeoDronaři CZ](https://geodronari.cz/2026/08/17/svatyne-silver-cup-v-miniature/)
 
 Přes Blender MCP byla ověřena zdrojová síť a z řezů a ortografických pohledů byly získány podklady pro rekonstrukci. Přes FreeCAD MCP z nich vznikl parametrický model obvodových stěn, střechy, 23 oken a dvou dveří. Pasport se soustředí na vnější obálku budovy. Rozměry vycházejí z měřítka výtisku a skutečné měřítko stavby zůstává neurčené.

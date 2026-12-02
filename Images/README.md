@@ -2,6 +2,12 @@
 
 [Zpět na popis projektu](../README.md)
 
+## Titulní obrázek
+
+Přechod od fotogrammetrického skenu k parametrickému modelu budovy.
+
+![Svatyně Silver CUP: od 3D skenu k modelu budovy](titulni-obrazek-svatyne-silver-cup-v3.png)
+
 ## Blender – zdrojový fotogrammetrický model
 
 ### Čelní pohled
